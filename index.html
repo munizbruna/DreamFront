@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Dream Hotel</title>
+    <style>
+      body {
+        font-family: Arial, sans-serif;
+        margin: 0;
+        padding: 0;
+        background-color: #f4f4f4;
+      }
+      nav {
+        background-color: #333;
+        color: #fff;
+        padding: 10px 0;
+      }
+      nav ul {
+        list-style-type: none;
+        margin: 0;
+        padding: 0;
+        display: flex;
+        justify-content: center;
+      }
+      nav ul li {
+        margin: 0 15px;
+      }
+      nav ul li a {
+        color: #fff;
+        text-decoration: none;
+        font-size: 18px;
+      }
+      nav ul li a:hover {
+        text-decoration: underline;
+      }
+      h1,
+      h2 {
+        text-align: center;
+      }
+      header{   
+        background-color: #fff;
+        padding: 20px;
+        text-align: center;
+        box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+      }
+      section {
+        max-width: 800px;
+        margin: 20px auto;
+        padding: 20px;
+        background-color: #fff;
+        border-radius: 8px;
+        box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+      }
+      #card_hoteis {
+        display: flex;
+        gap: 15px;
+      }
+
+      .hotel-card {
+        border: 1px solid #ddd;
+        border-radius: 8px;
+        padding: 15px;
+        margin-bottom: 15px;
+        background-color: #f9f9f9;
+      }
+    </style>
+  </head>
+  <body>
+    <nav>
+      <ul>
+        <li><a href="index.html">Início</a></li>
+        <li><a href="hoteis.html"> Cadastro Hotéis</a></li>
+        <li><a href="quarto.html">Cadastro Quartos</a></li>
+      </ul>
+    </nav>
+    <header>
+      <h1>Dream Hotel</h1>
+      <p>O melhor hotel da cidade!</p>
+    </header>
+    <section>
+      <h2>Hotéis</h2>
+      <div id="card_hoteis"></div>
+      <div id="detalhes_hoteis"></div>
+    </section>
+
+    <script src="script.js"></script>
+  </body>
+</html>
